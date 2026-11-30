@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Léo Chen — Data Analyst</title>
+  <meta name="description" content="Portfolio de Léo Chen, étudiant ingénieur Data & IA à l'ESILV, en recherche de stage Data Analyst à partir d'avril 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body>
+  <!-- ===== FOND VIVANT ===== -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+  </div>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav">
+    <a href="#top" class="logo">LC<span>.</span></a>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#journey">Parcours</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <p class="eyebrow reveal"><span class="dot"></span> En recherche de stage Data Analyst · dès avril 2027</p>
+      <h1 class="reveal">
+        Salut, je suis <span class="gradient-text">Léo Chen</span><br />
+        <span class="typed" data-words='["Data Analyst","Étudiant ingénieur Data & IA","Fan de dataviz","Créateur de contenu IA"]'></span><span class="caret">|</span>
+      </h1>
+      <p class="lead reveal">
+        Je collecte, nettoie et analyse des données issues d'API et de bases SQL,
+        puis je les transforme en tableaux de bord clairs qui aident à décider.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary magnetic">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Me contacter</a>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Défiler"><span></span></a>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="about" class="section">
+      <h2 class="section-title reveal"><span>01</span> À propos</h2>
+      <div class="about-grid">
+        <div class="glass about-text reveal">
+          <p>
+            Étudiant en M1 à l'<strong>ESILV</strong>, majeure Data &amp; Intelligence Artificielle,
+            j'aime partir de données brutes pour en tirer des indicateurs concrets :
+            pipelines Python, requêtes SQL, modèles de machine learning et dashboards interactifs.
+          </p>
+          <p>
+            Curieux et autonome, je souhaite apprendre au contact de consultants et transformer
+            la data en décisions utiles. En 2026, j'ai passé un semestre d'échange à
+            <strong>Hanyang University</strong>, à Séoul.
+          </p>
+          <ul class="interests">
+            <li>🎬 Chaîne YouTube ChinaStoryMedia (vidéos IA)</li>
+            <li>🏀 Basketball depuis 6+ ans</li>
+            <li>🎮 Top 1 % League of Legends &amp; Valorant</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="glass stat reveal"><strong data-count="4">0</strong><span>projets data &amp; dev</span></div>
+          <div class="glass stat reveal"><strong data-count="3">0</strong><span>langues : français, anglais C1, chinois B2</span></div>
+          <div class="glass stat reveal"><strong data-count="1" data-prefix="Top " data-suffix=" %">0</strong><span>en compétitif sur LoL &amp; Valorant</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section id="skills" class="section">
+      <h2 class="section-title reveal"><span>02</span> Compétences</h2>
+      <div class="marquee reveal">
+        <div class="marquee-track">
+          <span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span><span>Matplotlib</span><span>Excel / VBA</span><span>API REST</span><span>MySQL</span><span>SQLite</span><span>C#</span><span>Claude</span>
+          <span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span><span>Matplotlib</span><span>Excel / VBA</span><span>API REST</span><span>MySQL</span><span>SQLite</span><span>C#</span><span>Claude</span>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <div class="glass skill-card tilt reveal">
+          <div class="icon">🗄️</div>
+          <h3>Data</h3>
+          <p>Collecte via API REST, nettoyage avec Pandas et NumPy, stockage et requêtes SQL (MySQL, SQLite), Excel/VBA.</p>
+        </div>
+        <div class="glass skill-card tilt reveal">
+          <div class="icon">📈</div>
+          <h3>Stats &amp; ML</h3>
+          <p>Statistiques descriptives, corrélations et modèles de machine learning avec scikit-learn.</p>
+        </div>
+        <div class="glass skill-card tilt reveal">
+          <div class="icon">📊</div>
+          <h3>Dataviz</h3>
+          <p>Tableaux de bord interactifs avec Streamlit et Plotly, graphiques Matplotlib, suivi de KPI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section id="projects" class="section">
+      <h2 class="section-title reveal"><span>03</span> Projets</h2>
+      <div class="projects-grid">
+        <!-- Pour ajouter des liens à un projet, ajoute sous les tags :
+             <div class="project-links"><a href="URL" target="_blank" rel="noopener">Code ↗</a></div> -->
+        <article class="glass project tilt reveal">
+          <div class="project-visual v1"><span>Projet Crypto</span></div>
+          <div class="project-body">
+            <h3>Projet Crypto <small class="badge">en cours</small></h3>
+            <p>Pipeline de données et dashboard de KPI : extraction via l'API REST Kraken, nettoyage avec Pandas
+              et stockage SQL, puis un dashboard Streamlit/Plotly (prix, volatilité, RSI) et un modèle
+              de classification pour anticiper les tendances.</p>
+            <ul class="tags"><li>Python</li><li>SQL</li><li>scikit-learn</li><li>Streamlit</li><li>Plotly</li></ul>
+          </div>
+        </article>
+
+        <article class="glass project tilt reveal">
+          <div class="project-visual v2"><span>ANSSI &amp; CVE</span></div>
+          <div class="project-body">
+            <h3>Projet ANSSI &amp; CVE</h3>
+            <p>Automatisation d'un reporting multi-sources : croisement des flux CERT-FR et des API MITRE
+              et FIRST, avec visualisations et alertes automatiques.</p>
+            <ul class="tags"><li>Python</li><li>Pandas</li><li>API REST</li></ul>
+          </div>
+        </article>
+
+        <article class="glass project tilt reveal">
+          <div class="project-visual v3"><span>Riot API</span></div>
+          <div class="project-body">
+            <h3>Projet Riot API</h3>
+            <p>Analyse exploratoire et statistique de données de parties : écarts, winrates conditionnels,
+              patterns de performance et recommandations.</p>
+            <ul class="tags"><li>Python</li><li>Pandas</li><li>Statistiques</li></ul>
+          </div>
+        </article>
+
+        <article class="glass project tilt reveal">
+          <div class="project-visual v4"><span>Liv'In Paris</span></div>
+          <div class="project-body">
+            <h3>Liv'In Paris</h3>
+            <p>Application de livraison de repas : modélisation d'une base SQL (clients, commandes),
+              interface graphique et algorithmes de graphes.</p>
+            <ul class="tags"><li>C#</li><li>SQL</li><li>Graphes</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== PARCOURS ===== -->
+    <section id="journey" class="section">
+      <h2 class="section-title reveal"><span>04</span> Parcours</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <time>2023 — 2028</time>
+          <h3>ESILV · Diplôme d'ingénieur, majeure Data &amp; IA</h3>
+          <p>Paris-La Défense. Actuellement en M1.</p>
+        </li>
+        <li class="reveal">
+          <time>Mars — Juin 2026</time>
+          <h3>Semestre d'échange · Hanyang University</h3>
+          <p>Séoul, Corée du Sud. GPA : 84/100.</p>
+        </li>
+        <li class="reveal">
+          <time>Juin — Sept. 2024</time>
+          <h3>Conseiller Location · Nexity Studéa</h3>
+          <p>Résidence Paris Vivaldi (12e) : accueil et conseil des locataires pendant la rentrée,
+            suivi des dossiers, contrats, paiements et états des lieux.</p>
+        </li>
+        <li class="reveal">
+          <time>2023</time>
+          <h3>Baccalauréat général · mention Très Bien</h3>
+          <p>Lycée Notre-Dame des Missions, Charenton-le-Pont.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="glass contact-card reveal">
+        <h2>Un stage en data à pourvoir ?<br /><span class="gradient-text">Parlons-en.</span></h2>
+        <p>Disponible pour un stage Data Analyst à partir d'avril 2027, à Paris.</p>
+        <a href="mailto:leochen260@gmail.com" class="btn btn-primary btn-lg magnetic">leochen260@gmail.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/leo-chen260" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- Ajoute tes liens ici, par exemple :
+          <a href="https://github.com/TON_PSEUDO" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.youtube.com/@TA_CHAINE" target="_blank" rel="noopener">YouTube</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Léo Chen. Fait avec ✦ et beaucoup de données.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
